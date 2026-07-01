@@ -1,0 +1,85 @@
+/* dashboard.css — Dark aerospace theme */
+
+.chart-legend {
+    -fx-background-color: #0f152599;
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 4;
+}
+
+.chart-legend-item-symbol {
+    -fx-background-radius: 2;
+    -fx-min-width: 22px;
+    -fx-min-height: 5px;
+    -fx-max-height: 5px;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #dde1ee;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 4;
+}
+
+.chart-title {
+    -fx-text-fill: #8a9ab8;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #1e2a42;
+    -fx-stroke-width: 0.5;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #1e2a42;
+    -fx-stroke-width: 0.5;
+}
+
+.axis-label {
+    -fx-text-fill: #6b7894;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 11px;
+}
+
+.axis .tick-label {
+    -fx-fill: #6b7894;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 10px;
+}
+
+.separator .line {
+    -fx-border-color: #1e2a42;
+}
+
+.combo-box .cell {
+    -fx-text-fill: #e8eaf0;
+    -fx-font-family: 'Courier New';
+    -fx-background-color: #0f1525;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #0f1525;
+    -fx-border-color: #1e2a42;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #e8eaf0;
+    -fx-background-color: #0f1525;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 12px;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #141c2e;
+}
+
+.scroll-bar {
+    -fx-background-color: #0f1525;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #1e2a42;
+}
